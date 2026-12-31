@@ -1,0 +1,25 @@
+# Line endings: keep scripts in Unix format so they run on Linux clusters, wherever they were edited
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# Binary files: never diff or convert them
+*.keras binary
+*.h5 binary
+*.npy binary
+*.npz binary
+*.pdf binary
+*.png binary
+
+# Language statistics: count the code as Python and Shell
+*.py linguist-language=Python linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+
+# Data and stored models are not code: leave them out of the language bar
+archive/** linguist-vendored
+models/** linguist-vendored
+*.json linguist-generated
+*.csv linguist-generated

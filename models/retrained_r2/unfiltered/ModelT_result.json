@@ -1,0 +1,29 @@
+{
+  "run": "retrained_r2",
+  "set": "unfiltered",
+  "model": "ModelT",
+  "config": [
+    25,
+    30,
+    "tanh",
+    "tanh",
+    0.0001,
+    "nadam"
+  ],
+  "seed": 20261429,
+  "epochs_run": 337,
+  "stopped_early": true,
+  "final_training_loss": 6.414247764041647e-05,
+  "final_validation_loss": 5.406849959399551e-05,
+  "minutes": 582.3768564462662,
+  "train_pairs": 1600800,
+  "validation_pairs": 400200,
+  "environment": {
+    "python": "3.9.20",
+    "platform": "Linux-3.10.0-1160.108.1.el7.x86_64-x86_64-with-glibc2.17",
+    "host": "compute-3-18.local",
+    "numpy": "1.23.5",
+    "scipy": "1.13.1",
+    "tensorflow": "2.12.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "run": "retrained_r3",
+  "set": "unfiltered",
+  "model": "ModelO",
+  "config": [
+    25,
+    30,
+    "sigmoid",
+    "sigmoid",
+    0.0001,
+    "adam"
+  ],
+  "seed": 20261524,
+  "epochs_run": 150,
+  "stopped_early": true,
+  "final_training_loss": 5.3397925512399524e-05,
+  "final_validation_loss": 4.617271770257503e-05,
+  "minutes": 208.13887572288513,
+  "train_pairs": 1600800,
+  "validation_pairs": 400200,
+  "environment": {
+    "python": "3.9.20",
+    "platform": "Linux-3.10.0-1160.108.1.el7.x86_64-x86_64-with-glibc2.17",
+    "host": "compute-3-18.local",
+    "numpy": "1.23.5",
+    "scipy": "1.13.1",
+    "tensorflow": "2.12.0"
+  }
+}

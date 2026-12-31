@@ -1,0 +1,9 @@
+# Author: Anthony S. Miller, University of Essex
+# Date: 17/10/2025
+# pip alternative to environment.yml (versions that produced the published results)
+numpy==1.23.5
+scipy==1.13.1
+pandas
+matplotlib
+h5py
+tensorflow==2.12.*

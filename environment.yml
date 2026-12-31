@@ -1,0 +1,18 @@
+# Author: Anthony S. Miller, University of Essex
+# Date: 17/10/2025
+# The environment that produced the published results and this replication (Ceres, Research2024).
+# Later versions also work: the replication was tested with Python 3.13, NumPy 2.5, SciPy 1.18 and
+# TensorFlow 2.22 and gave identical prediction horizons.
+name: kop-replication
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9.20
+  - numpy=1.23.5
+  - scipy=1.13.1
+  - pandas
+  - matplotlib
+  - h5py
+  - pip
+  - pip:
+      - tensorflow==2.12.*

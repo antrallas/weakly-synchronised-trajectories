@@ -1,0 +1,29 @@
+{
+  "run": "retrained_r4",
+  "set": "kop",
+  "model": "ModelL",
+  "config": [
+    25,
+    25,
+    "softmax",
+    "relu",
+    0.0001,
+    "nadam"
+  ],
+  "seed": 20261621,
+  "epochs_run": 326,
+  "stopped_early": true,
+  "final_training_loss": 7.542017556261271e-05,
+  "final_validation_loss": 5.243462510406971e-05,
+  "minutes": 540.6843933701515,
+  "train_pairs": 1600800,
+  "validation_pairs": 400200,
+  "environment": {
+    "python": "3.9.20",
+    "platform": "Linux-3.10.0-1160.108.1.el7.x86_64-x86_64-with-glibc2.17",
+    "host": "compute-3-18.local",
+    "numpy": "1.23.5",
+    "scipy": "1.13.1",
+    "tensorflow": "2.12.0"
+  }
+}

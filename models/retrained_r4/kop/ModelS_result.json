@@ -1,0 +1,29 @@
+{
+  "run": "retrained_r4",
+  "set": "kop",
+  "model": "ModelS",
+  "config": [
+    30,
+    30,
+    "sigmoid",
+    "tanh",
+    0.0001,
+    "adam"
+  ],
+  "seed": 20261628,
+  "epochs_run": 112,
+  "stopped_early": true,
+  "final_training_loss": 6.745437713107094e-05,
+  "final_validation_loss": 5.6904766097432e-05,
+  "minutes": 159.26181618769962,
+  "train_pairs": 1600800,
+  "validation_pairs": 400200,
+  "environment": {
+    "python": "3.9.20",
+    "platform": "Linux-3.10.0-1160.108.1.el7.x86_64-x86_64-with-glibc2.17",
+    "host": "compute-3-18.local",
+    "numpy": "1.23.5",
+    "scipy": "1.13.1",
+    "tensorflow": "2.12.0"
+  }
+}
